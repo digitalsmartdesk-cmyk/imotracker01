@@ -1,0 +1,72 @@
+[
+  {
+    "letter": "A",
+    "name": "Peer Pressure & Comparison",
+    "tagline": "How much is your child's self-worth, choices, and behaviour shaped by classmates — their marks, opinions, and expectations?",
+    "parentQ": "How much is peer pressure shaping my child's self-worth, choices, and behaviour?",
+    "why": "Competitive school culture, rank-based evaluation, and tight peer groups make comparison and peer pressure particularly intense. This assessment tracks how much a child's choices and sense of self are driven by peers rather than their own values.",
+    "minutes": 5,
+    "n": 16,
+    "samples": [
+      "How often do you compare yourself to your classmates — marks, looks, sports, popularity?",
+      "Your friend group starts liking something you personally don't enjoy. What do you usually do?",
+      "How accepted and included do you feel within your main friend group?"
+    ]
+  },
+  {
+    "letter": "B",
+    "name": "Parental Pressure & Communication",
+    "tagline": "Does your child feel heard, supported, and safely connected at home — or pressured, compared, and misunderstood?",
+    "parentQ": "Does my child feel heard and supported at home — or pressured and misunderstood?",
+    "why": "High academic expectations, family honour, and hierarchical parent-child relationships create a specific pressure landscape. This assessment tracks whether home is experienced as a safe base or a source of stress — and whether parents and children are genuinely connecting.",
+    "minutes": 6,
+    "n": 18,
+    "samples": [
+      "How high do you feel your parents' expectations are for you — in studies, behaviour, and life?",
+      "How easy is it for you to talk to your parents about things that are bothering you?",
+      "How much say do you have in decisions about your own life — what to study, how to spend time, what hobbies to pursue?"
+    ]
+  },
+  {
+    "letter": "C",
+    "name": "School Environment & Comfort",
+    "tagline": "Does your child feel safe, engaged, and valued at school — or stressed, invisible, and reluctant to be there?",
+    "parentQ": "Does my child feel safe and engaged at school?",
+    "why": "Schools are often the most competitive, stressful environment a child experiences. Classroom dynamics, teacher behaviour, exam culture, and institutional rigidity all shape how comfortable and engaged a child feels at school.",
+    "minutes": 6,
+    "n": 17,
+    "samples": [
+      "How much do you enjoy going to school?",
+      "How afraid are you of giving a wrong answer in class — of being laughed at or scolded?",
+      "How often are you treated badly, left out, or bullied at school — by classmates or seniors?"
+    ]
+  },
+  {
+    "letter": "D",
+    "name": "Voice — Being Heard",
+    "tagline": "Can your child speak up, express what they truly think, and feel taken seriously by the adults in their life?",
+    "parentQ": "Can my child speak up and feel taken seriously?",
+    "why": "Hierarchical family and school cultures often prioritise obedience over children's voice. Children may learn early that disagreeing with parents or teachers is unsafe. This assessment tracks whether your child has a functional voice — the ability to express genuine thoughts and feel heard.",
+    "minutes": 5,
+    "n": 16,
+    "samples": [
+      "Overall, how much do you feel your opinions and feelings matter to your teachers?",
+      "Your parents make a decision you strongly disagree with — about school, activities, or something personal. What do you do?",
+      "How often do adults — parents or teachers — interrupt you, ignore you, or dismiss what you say?"
+    ]
+  },
+  {
+    "letter": "E",
+    "name": "Academic Interests vs Rewards",
+    "tagline": "What does your child genuinely love to learn — and does that match what they feel rewarded and valued for at home and school?",
+    "parentQ": "Does what my child loves match what they're rewarded for?",
+    "why": "The gap between what a child is intrinsically interested in and what the school-family system rewards is one of the most psychologically important dynamics in Indian child development. This assessment maps that gap — and its emotional effects.",
+    "minutes": 6,
+    "n": 17,
+    "samples": [
+      "How much do your parents value creative subjects like art, music, dance, drama, or writing?",
+      "Do you have a skill or talent that you feel is not recognised or valued by your parents or school?",
+      "How well does the way your teachers teach match the way you actually learn best?"
+    ]
+  }
+]

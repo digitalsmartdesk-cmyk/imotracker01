@@ -1,0 +1,130 @@
+[
+  {
+    "domain": "Peer Awareness",
+    "type": "scale",
+    "text": "How much do you think about what your classmates or friends think of you?",
+    "lo": "Not much — I rarely think about it",
+    "hi": "A great deal — I think about it almost all the time"
+  },
+  {
+    "domain": "Comparison Frequency",
+    "type": "freq",
+    "text": "How often do you compare yourself to your classmates — marks, looks, sports, popularity?"
+  },
+  {
+    "domain": "Comparison Feeling",
+    "type": "single",
+    "text": "When you compare yourself to classmates who are doing better than you, how does it usually make you feel?",
+    "help": "Pick the one that feels most true.",
+    "options": [
+      "Motivated — I want to do better too",
+      "Sad or discouraged — I feel I'm not good enough",
+      "Jealous or resentful",
+      "Indifferent — it doesn't really affect me",
+      "Ashamed — especially in front of family",
+      "A mix of motivated and bad at the same time"
+    ]
+  },
+  {
+    "domain": "Rank & Marks Pressure",
+    "type": "scale",
+    "text": "How much pressure do you feel because of your class rank or exam marks?",
+    "lo": "Very little — marks don't stress me much",
+    "hi": "Extreme — marks feel like the most important thing in my life"
+  },
+  {
+    "domain": "Behaviour Change for Peers",
+    "type": "single",
+    "text": "Your friend group starts liking something you personally don't enjoy. What do you usually do?",
+    "options": [
+      "Pretend to like it so I fit in",
+      "Stay honest — I say I'm not into it",
+      "Try it genuinely to see if I like it",
+      "Go quiet and avoid the topic",
+      "Feel left out and wish I liked it too"
+    ]
+  },
+  {
+    "domain": "Standing Up to Peers",
+    "type": "scale",
+    "text": "How easy is it for you to say no or disagree with your friend group?",
+    "lo": "Very hard — I almost always go along with the group",
+    "hi": "Very easy — I'm comfortable disagreeing"
+  },
+  {
+    "domain": "Social Media Comparison",
+    "type": "scale",
+    "text": "How much does what you see others posting online — Instagram, WhatsApp, YouTube — make you feel bad about yourself?",
+    "lo": "Not at all — it doesn't affect me",
+    "hi": "A lot — I often feel my life is worse than others'"
+  },
+  {
+    "domain": "Copying Behaviour",
+    "type": "freq",
+    "text": "How often do you copy what others are doing — buying similar things, doing the same activities — just to fit in?"
+  },
+  {
+    "domain": "Friend Group Acceptance",
+    "type": "scale",
+    "text": "How accepted and included do you feel within your main friend group?",
+    "lo": "Very excluded — I often feel like an outsider",
+    "hi": "Very included — I feel completely accepted"
+  },
+  {
+    "domain": "Teasing & Mockery",
+    "type": "freq",
+    "text": "How often do classmates make fun of you — about marks, looks, interests, or your family?"
+  },
+  {
+    "domain": "Response to Being Mocked",
+    "type": "single",
+    "text": "Someone at school makes fun of you in front of others. What do you usually do?",
+    "options": [
+      "Laugh it off and move on",
+      "Say something back confidently",
+      "Go quiet and feel upset inside",
+      "Cry or feel very hurt",
+      "Tell a teacher or parent",
+      "Make fun of them back"
+    ]
+  },
+  {
+    "domain": "Competition Feeling",
+    "type": "scale",
+    "text": "How do you feel about competition with classmates — in marks, sports, or activities?",
+    "lo": "I hate competition — it makes me very anxious",
+    "hi": "I love competition — it motivates me completely"
+  },
+  {
+    "domain": "Parent-Peer Comparison",
+    "type": "freq",
+    "text": "How often do your parents compare you to other children — relatives, neighbours, classmates?"
+  },
+  {
+    "domain": "Self-Worth & Others' Success",
+    "type": "agree",
+    "text": "Respond to this statement:",
+    "statement": "When my classmate does better than me in something, it makes me feel worse about myself.",
+    "options": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly agree"
+    ]
+  },
+  {
+    "domain": "Peer Values Alignment",
+    "type": "scale",
+    "text": "How similar are your values and opinions to those of your friend group?",
+    "lo": "Very different — I often feel I don't fit in",
+    "hi": "Very similar — we think and feel the same way about most things"
+  },
+  {
+    "domain": "Peer Pressure Reflection",
+    "type": "open",
+    "text": "Write about one time when you did something you didn't really want to do because of what friends or classmates expected.",
+    "help": "Write as much or as little as you like — there's no wrong answer. Max 3 sentences.",
+    "placeholder": "It happened when…"
+  }
+]
